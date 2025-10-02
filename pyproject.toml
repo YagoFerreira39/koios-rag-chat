@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "Koios"
+version = "0.1.0"
+description = "Minimal FastAPI RAG backend (Pinecone + Mongo + Ollama)"
+authors = ["Yago Ferreira <yagojj@gmail.com>]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.14"
+pydantic-settings = "^2.4.0"
+motor = "^3.5.1"
+pinecone-client = "^5.0.1"
+sentence-transformers = "^3.0.1"
+ollama = "^0.4.7"
+python-dotenv = "^1.0.1"
+fastapi = "^0.115.14"
+uvicorn = "^0.30.6"
+pyfiglet = "^1.0.4"
+python-decouple = "^3.8"
+witch-doctor = "^1.2.1"
+loglifos = "^0.2.1"
+meeseeks-singleton = "^0.4.4"
+black = "^25.9.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.1.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
